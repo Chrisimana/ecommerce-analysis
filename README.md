@@ -4,7 +4,7 @@ Proyek akhir kelas **Belajar Fundamental Analisis Data** dalam program **Coding 
 
 Proyek ini menganalisis data transaksi marketplace e-commerce di Brasil (September 2016 – Oktober 2018) untuk menjawab: *produk apa yang paling menghasilkan, kapan pesanan paling ramai, dan seberapa besar keterlambatan pengiriman memengaruhi kepuasan pelanggan?* Hasilnya disajikan dalam notebook analisis dan dashboard interaktif.
 
-🔗 **Dashboard:** 
+🔗 **Dashboard:** https://chrisimana-ecommerce-analysis.streamlit.app/
 
 ---
 

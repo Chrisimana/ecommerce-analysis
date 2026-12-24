@@ -1,14 +1,14 @@
-# 🛒 E-Commerce Analytics: Analisis Data & Dashboard Interaktif
+# E-Commerce Analytics: Analisis Data & Dashboard Interaktif
 
 Proyek akhir kelas **Belajar Fundamental Analisis Data** dalam program **Coding Camp powered by DBS Foundation x Dicoding**.
 
 Proyek ini menganalisis data transaksi marketplace e-commerce di Brasil (September 2016 – Oktober 2018) untuk menjawab: *produk apa yang paling menghasilkan, kapan pesanan paling ramai, dan seberapa besar keterlambatan pengiriman memengaruhi kepuasan pelanggan?* Hasilnya disajikan dalam notebook analisis dan dashboard interaktif.
 
-🔗 **Dashboard:** https://chrisimana-ecommerce-analysis.streamlit.app/
+**Dashboard:** https://chrisimana-ecommerce-analysis.streamlit.app/
 
 ---
 
-## 📌 Ringkasan Temuan
+## Ringkasan Temuan
 
 | # | Pertanyaan bisnis | Temuan utama |
 |---|---|---|
@@ -28,11 +28,11 @@ Proyek ini menganalisis data transaksi marketplace e-commerce di Brasil (Septemb
   <img src="assets/04_rfm_segmen.png" width="49%" alt="Segmentasi RFM">
 </p>
 
-> ⚠️ **Catatan kualitas data:** terdapat **547 pesanan dengan lebih dari satu ulasan**. Jika tabel digabung begitu saja, baris pesanan akan terduplikasi dan pendapatan terhitung ganda. Proyek ini mengambil satu ulasan terbaru per pesanan (dibuktikan di bagian *Assessing Data* pada notebook).
+ **Catatan kualitas data:** terdapat **547 pesanan dengan lebih dari satu ulasan**. Jika tabel digabung begitu saja, baris pesanan akan terduplikasi dan pendapatan terhitung ganda. Proyek ini mengambil satu ulasan terbaru per pesanan (dibuktikan di bagian *Assessing Data* pada notebook).
 
 ---
 
-## 🧰 Alur & Teknologi
+## Alur & Teknologi
 
 - **Data wrangling:** gathering 6 tabel relasional, assessing (missing value, duplikat, ulasan ganda, kategori tanpa terjemahan, outlier IQR durasi pengiriman, `customer_id` vs `customer_unique_id`), cleaning (tipe data, filter pesanan *delivered*, terjemahan kategori, deduplikasi ulasan, fitur keterlambatan)
 - **EDA:** agregasi per kategori, bulan, hari/jam, kelompok keterlambatan, dan negara bagian; kurva Pareto; analisis RFM
@@ -40,7 +40,7 @@ Proyek ini menganalisis data transaksi marketplace e-commerce di Brasil (Septemb
 - **Dashboard:** Streamlit dengan filter rentang tanggal dan negara bagian, insight yang ikut berubah mengikuti filter
 - **Bahasa & library:** Python, pandas, NumPy, Matplotlib, Seaborn, Plotly, Streamlit
 
-## 📊 Fitur Dashboard
+## Fitur Dashboard
 
 - Ringkasan KPI: total pendapatan, total pesanan, rata-rata nilai pesanan, persentase pesanan terlambat, dan skor ulasan rata-rata
 - Pendapatan per kategori (Top-N, kurva Pareto, kategori terendah)
@@ -49,7 +49,7 @@ Proyek ini menganalisis data transaksi marketplace e-commerce di Brasil (Septemb
 - Segmentasi pelanggan (RFM)
 - Kesimpulan dan rekomendasi bisnis
 
-## 🗂️ Struktur Repositori
+## Struktur Repositori
 
 ```
 ├── dashboard.py                  # Aplikasi Streamlit
@@ -73,6 +73,10 @@ Proyek ini menganalisis data transaksi marketplace e-commerce di Brasil (Septemb
 > `orders_main.csv` dan `items_main.csv` dihasilkan oleh notebook (bagian *Cleaning Data*). Tabel `geolocation`, `sellers`, dan `order_payments` dari dataset asli tidak dipakai sehingga tidak disertakan.
 
 
-## 📚 Sumber Data
+## Sumber Data
 
 Brazilian E-Commerce Public Dataset by Olist (E-Commerce Public Dataset), data pesanan marketplace di Brasil periode 2016–2018. Tersedia di Kaggle.
+
+## Lisensi
+
+Kode pada repositori ini berlisensi [MIT](LICENSE.md). Model dilatih sendiri dalam proyek ini, tetapi pemakaiannya tetap mengikuti ketentuan sumber data yang digunakan.
